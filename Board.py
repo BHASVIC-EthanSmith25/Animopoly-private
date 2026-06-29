@@ -5,21 +5,24 @@ class Board:
 
     def generateSpaces(self):
         boardData = {
-            0: "START", 15: "MISS A TURN"
+            0: "START", 1: "Cow", 2: "Cat", 3: "Dog", 4: "Frog", 5: "Seagull", 6: "Whale", 7: "Tiger", 8: "Monkey",
+            9: "Giraffe", 10: "Horse", 11: "Spider", 12: "Sloth", 13: "Kangaroo", 14: "Zebra", 15: "MISS A TURN", 
+            16: "Hippo", 17: "Bear", 18: "Fox", 19: "Elephant", 20: "Gorilla", 21: "Pigeon", 22: "Shark", 23: "Snake",
+            24: "Koala", 25: "Salmon", 26: "Turtle"
         }
-        for i in range(self.spaces):
-            if i not in boardData:
-                boardData[i] = ""
-
         return boardData
     
     def movePlayer(self, currentPos):
-        newPosition = currentPos + diceRoll
+        newPosition = currentPos + total % self.spaces
         return newPosition
     
+   
+                
+
+
+
     
-grid = [["" for i in range(8)] for i in range(7)]
-print(grid)
+
 
 
     
